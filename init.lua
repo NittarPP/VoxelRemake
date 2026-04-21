@@ -8,7 +8,7 @@ getgenv().VoxelSAS = {
     execution = "VoxelRemake",
     version = "1.0.0",
     agent = "VoxelRemake-Internal",
-    website = "https://voxla.xyz"
+    website = "https://raw.githubusercontent.com/NittarPP/VoxelRemake/refs/heads/main/"
 }
 
 getgenv().getexecutorname = function()
